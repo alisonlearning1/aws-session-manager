@@ -78,4 +78,4 @@ $ ip addr
        valid_lft 2494sec preferred_lft 2494sec
     inet6 fe80::409:dcff:feb6:8b27/64 scope link 
        valid_lft forever preferred_lft forever
-```
+```# aws-session-manager
